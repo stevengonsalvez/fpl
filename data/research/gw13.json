@@ -1,7 +1,7 @@
 {
   "gameweek": 13,
   "deadline_utc": "2026-12-01T18:30:00Z",
-  "captured_at_utc": "2026-11-28T09:57:33.610863+00:00",
+  "captured_at_utc": "2026-11-28T18:05:56.764218+00:00",
   "fixtures": [
     {
       "home": "COV",
@@ -152,87 +152,94 @@
         "id": 368,
         "name": "Szoboszlai",
         "team": "LIV",
-        "target_pct": 95.4,
+        "target_pct": 99.2,
         "cost": 6.7
+      },
+      {
+        "id": 112,
+        "name": "Van Hecke",
+        "team": "TOT",
+        "target_pct": 83.7,
+        "cost": 5.2
       },
       {
         "id": 86,
         "name": "Lewis-Potter",
         "team": "BRE",
-        "target_pct": 80.9,
+        "target_pct": 83.1,
         "cost": 5.5
       }
     ],
     "imminent_falls": [
       {
-        "id": 445,
-        "name": "Thiaw",
-        "team": "NEW",
-        "target_pct": -99.5,
-        "cost": 4.9
-      },
-      {
-        "id": 155,
-        "name": "Enzo",
-        "team": "MCI",
-        "target_pct": -99.0,
-        "cost": 6.9
+        "id": 186,
+        "name": "Mason-Clark",
+        "team": "COV",
+        "target_pct": -173.9,
+        "cost": 5.3
       },
       {
         "id": 412,
         "name": "Lammens",
         "team": "MUN",
-        "target_pct": -98.2,
+        "target_pct": -101.7,
         "cost": 4.8
       },
       {
-        "id": 439,
-        "name": "\u0160e\u0161ko",
-        "team": "MUN",
-        "target_pct": -97.7,
+        "id": 155,
+        "name": "Enzo",
+        "team": "MCI",
+        "target_pct": -101.4,
         "cost": 6.9
       },
       {
-        "id": 156,
-        "name": "Neto",
-        "team": "CHE",
-        "target_pct": -96.8,
-        "cost": 6.6
+        "id": 229,
+        "name": "Tarkowski",
+        "team": "EVE",
+        "target_pct": -100.1,
+        "cost": 6.2
+      },
+      {
+        "id": 445,
+        "name": "Thiaw",
+        "team": "NEW",
+        "target_pct": -99.6,
+        "cost": 4.9
       },
       {
         "id": 473,
         "name": "Aina",
         "team": "NFO",
-        "target_pct": -96.8,
+        "target_pct": -99.4,
         "cost": 4.2
       },
       {
-        "id": 467,
-        "name": "Sels",
-        "team": "NFO",
-        "target_pct": -96.5,
+        "id": 439,
+        "name": "\u0160e\u0161ko",
+        "team": "MUN",
+        "target_pct": -99.2,
+        "cost": 6.9
+      },
+      {
+        "id": 327,
+        "name": "Bijol",
+        "team": "LEE",
+        "target_pct": -98.8,
         "cost": 5.0
       },
       {
         "id": 212,
         "name": "Hughes",
         "team": "CRY",
-        "target_pct": -96.0,
+        "target_pct": -98.1,
         "cost": 4.3
       },
       {
-        "id": 259,
-        "name": "Diop",
-        "team": "IPS",
-        "target_pct": -95.9,
-        "cost": 3.9
-      },
-      {
-        "id": 578,
-        "name": "Mudryk",
-        "team": "TOT",
-        "target_pct": -95.9,
-        "cost": 5.3
+        "id": 156,
+        "name": "Neto",
+        "team": "CHE",
+        "target_pct": -97.8,
+        "cost": 6.6
       }
     ]
   },
@@ -414,6 +421,15 @@
       "cost": 7.6
     },
     {
+      "id": 87,
+      "name": "Ajer",
+      "team": "BRE",
+      "position": "DEF",
+      "form": 7.0,
+      "total_points": 60,
+      "cost": 4.5
+    },
+    {
       "id": 249,
       "name": "Barry",
       "team": "EVE",
@@ -430,6 +446,24 @@
       "form": 6.8,
       "total_points": 51,
       "cost": 5.5
+    },
+    {
+      "id": 52,
+      "name": "Alysson",
+      "team": "AVL",
+      "position": "MID",
+      "form": 6.5,
+      "total_points": 36,
+      "cost": 4.9
+    },
+    {
+      "id": 85,
+      "name": "Van den Berg",
+      "team": "BRE",
+      "position": "DEF",
+      "form": 6.5,
+      "total_points": 29,
+      "cost": 4.9
     },
     {
       "id": 112,
@@ -459,40 +493,13 @@
       "cost": 6.6
     },
     {
-      "id": 166,
-      "name": "N.Jackson",
-      "team": "AVL",
-      "position": "FWD",
-      "form": 5.5,
-      "total_points": 56,
-      "cost": 7.3
-    },
-    {
-      "id": 480,
-      "name": "Gibbs-White",
-      "team": "NFO",
+      "id": 95,
+      "name": "O.Dango",
+      "team": "BRE",
       "position": "MID",
-      "form": 5.5,
-      "total_points": 54,
-      "cost": 7.8
-    },
-    {
-      "id": 542,
-      "name": "E.Le F\u00e9e",
-      "team": "SUN",
-      "position": "MID",
-      "form": 5.5,
-      "total_points": 49,
-      "cost": 5.7
-    },
-    {
-      "id": 52,
-      "name": "Alysson",
-      "team": "AVL",
-      "position": "MID",
-      "form": 5.2,
-      "total_points": 31,
-      "cost": 4.9
+      "form": 6.0,
+      "total_points": 43,
+      "cost": 6.2
     }
   ]
 }
