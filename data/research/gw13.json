@@ -1,7 +1,7 @@
 {
   "gameweek": 13,
   "deadline_utc": "2026-12-01T18:30:00Z",
-  "captured_at_utc": "2026-11-29T15:49:20.513317+00:00",
+  "captured_at_utc": "2026-11-29T22:34:10.489135+00:00",
   "fixtures": [
     {
       "home": "COV",
@@ -152,87 +152,122 @@
         "id": 112,
         "name": "Van Hecke",
         "team": "TOT",
-        "target_pct": 93.7,
+        "target_pct": 141.6,
         "cost": 5.2
+      },
+      {
+        "id": 79,
+        "name": "Evanilson",
+        "team": "BOU",
+        "target_pct": 105.3,
+        "cost": 6.6
+      },
+      {
+        "id": 295,
+        "name": "McBurnie",
+        "team": "HUL",
+        "target_pct": 89.2,
+        "cost": 5.5
       },
       {
         "id": 86,
         "name": "Lewis-Potter",
         "team": "BRE",
-        "target_pct": 85.7,
+        "target_pct": 87.1,
         "cost": 5.5
+      },
+      {
+        "id": 362,
+        "name": "Jacquet",
+        "team": "LIV",
+        "target_pct": 85.3,
+        "cost": 5.1
+      },
+      {
+        "id": 379,
+        "name": "Isak",
+        "team": "LIV",
+        "target_pct": 82.1,
+        "cost": 9.4
+      },
+      {
+        "id": 566,
+        "name": "Silva",
+        "team": "BOU",
+        "target_pct": 80.0,
+        "cost": 5.1
       }
     ],
     "imminent_falls": [
       {
+        "id": 399,
+        "name": "Cherki",
+        "team": "MCI",
+        "target_pct": -155.8,
+        "cost": 7.8
+      },
+      {
         "id": 377,
         "name": "Munoz",
         "team": "LIV",
-        "target_pct": -122.3,
+        "target_pct": -126.5,
         "cost": 6.5
+      },
+      {
+        "id": 427,
+        "name": "Mbeumo",
+        "team": "MUN",
+        "target_pct": -115.4,
+        "cost": 7.8
       },
       {
         "id": 212,
         "name": "Hughes",
         "team": "CRY",
-        "target_pct": -101.3,
+        "target_pct": -106.5,
         "cost": 4.3
-      },
-      {
-        "id": 439,
-        "name": "\u0160e\u0161ko",
-        "team": "MUN",
-        "target_pct": -100.2,
-        "cost": 6.9
       },
       {
         "id": 259,
         "name": "Diop",
         "team": "IPS",
-        "target_pct": -99.9,
+        "target_pct": -103.4,
         "cost": 3.9
       },
       {
-        "id": 399,
-        "name": "Cherki",
-        "team": "MCI",
-        "target_pct": -99.7,
-        "cost": 7.8
+        "id": 649,
+        "name": "Maitland-Niles",
+        "team": "EVE",
+        "target_pct": -102.1,
+        "cost": 4.5
       },
       {
-        "id": 156,
-        "name": "Neto",
-        "team": "CHE",
-        "target_pct": -99.2,
-        "cost": 6.6
+        "id": 439,
+        "name": "\u0160e\u0161ko",
+        "team": "MUN",
+        "target_pct": -101.0,
+        "cost": 6.9
       },
       {
         "id": 596,
         "name": "Ruggeri",
         "team": "AVL",
-        "target_pct": -98.3,
+        "target_pct": -100.2,
         "cost": 4.4
       },
       {
-        "id": 578,
-        "name": "Mudryk",
-        "team": "TOT",
-        "target_pct": -98.0,
-        "cost": 5.3
+        "id": 580,
+        "name": "Charles",
+        "team": "FUL",
+        "target_pct": -100.0,
+        "cost": 5.0
       },
       {
-        "id": 228,
-        "name": "King",
-        "team": "EVE",
-        "target_pct": -97.2,
-        "cost": 4.5
-      },
-      {
-        "id": 445,
-        "name": "Thiaw",
-        "team": "NEW",
-        "target_pct": -97.0,
-        "cost": 4.9
+        "id": 156,
+        "name": "Neto",
+        "team": "CHE",
+        "target_pct": -99.6,
+        "cost": 6.6
       }
     ]
   },
@@ -409,8 +444,8 @@
       "name": "McBurnie",
       "team": "HUL",
       "position": "FWD",
-      "form": 9.0,
-      "total_points": 60,
+      "form": 9.8,
+      "total_points": 63,
       "cost": 5.5
     },
     {
@@ -486,13 +521,13 @@
       "cost": 6.8
     },
     {
-      "id": 70,
-      "name": "Kluivert",
-      "team": "BOU",
-      "position": "MID",
-      "form": 6.2,
-      "total_points": 47,
-      "cost": 5.9
+      "id": 26,
+      "name": "Havertz",
+      "team": "ARS",
+      "position": "FWD",
+      "form": 6.0,
+      "total_points": 48,
+      "cost": 7.4
     }
   ]
 }
