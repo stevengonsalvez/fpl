@@ -1,7 +1,7 @@
 {
   "gameweek": 14,
   "deadline_utc": "2026-12-05T11:00:00Z",
-  "captured_at_utc": "2026-12-02T04:07:58.332767+00:00",
+  "captured_at_utc": "2026-12-03T04:09:45.411505+00:00",
   "fixtures": [
     {
       "home": "CHE",
@@ -59,31 +59,31 @@
       "id": 411,
       "name": "Haaland",
       "team": "MCI",
-      "predicted_eo_pct": 113.7
+      "predicted_eo_pct": 122.7
     },
     {
       "id": 40,
       "name": "Rogers",
       "team": "CHE",
-      "predicted_eo_pct": 53.4
-    },
-    {
-      "id": 124,
-      "name": "Gro\u00df",
-      "team": "BHA",
-      "predicted_eo_pct": 51.2
+      "predicted_eo_pct": 51.6
     },
     {
       "id": 115,
       "name": "De Cuyper",
       "team": "BHA",
-      "predicted_eo_pct": 50.6
+      "predicted_eo_pct": 50.7
+    },
+    {
+      "id": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "predicted_eo_pct": 49.7
     },
     {
       "id": 8,
       "name": "Calafiori",
       "team": "ARS",
-      "predicted_eo_pct": 44.9
+      "predicted_eo_pct": 44.3
     },
     {
       "id": 1,
@@ -95,37 +95,31 @@
       "id": 166,
       "name": "N.Jackson",
       "team": "AVL",
-      "predicted_eo_pct": 41.2
+      "predicted_eo_pct": 39.4
     },
     {
       "id": 68,
       "name": "Tavernier",
       "team": "BOU",
-      "predicted_eo_pct": 40.8
-    },
-    {
-      "id": 79,
-      "name": "Evanilson",
-      "team": "BOU",
-      "predicted_eo_pct": 35.4
-    },
-    {
-      "id": 379,
-      "name": "Isak",
-      "team": "LIV",
-      "predicted_eo_pct": 34.4
+      "predicted_eo_pct": 38.9
     },
     {
       "id": 366,
       "name": "Wirtz",
       "team": "LIV",
-      "predicted_eo_pct": 34.2
+      "predicted_eo_pct": 36.6
     },
     {
-      "id": 426,
-      "name": "B.Fernandes",
-      "team": "MUN",
-      "predicted_eo_pct": 29.4
+      "id": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "predicted_eo_pct": 33.9
+    },
+    {
+      "id": 379,
+      "name": "Isak",
+      "team": "LIV",
+      "predicted_eo_pct": 33.4
     },
     {
       "id": 4,
@@ -134,147 +128,139 @@
       "predicted_eo_pct": 27.0
     },
     {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "predicted_eo_pct": 26.6
+    },
+    {
       "id": 399,
       "name": "Cherki",
       "team": "MCI",
-      "predicted_eo_pct": 26.3
+      "predicted_eo_pct": 25.2
     },
     {
       "id": 112,
       "name": "Van Hecke",
       "team": "TOT",
-      "predicted_eo_pct": 23.7
+      "predicted_eo_pct": 23.2
     }
   ],
   "price_changes": {
     "imminent_rises": [
       {
-        "id": 356,
-        "name": "Virgil",
-        "team": "LIV",
-        "target_pct": 98.8,
-        "cost": 6.4
-      },
-      {
-        "id": 53,
-        "name": "Manzambi",
-        "team": "AVL",
-        "target_pct": 97.4,
-        "cost": 6.2
-      },
-      {
-        "id": 87,
-        "name": "Ajer",
-        "team": "BRE",
-        "target_pct": 97.4,
-        "cost": 4.5
-      },
-      {
-        "id": 366,
-        "name": "Wirtz",
-        "team": "LIV",
-        "target_pct": 93.9,
-        "cost": 7.7
+        "id": 566,
+        "name": "Silva",
+        "team": "BOU",
+        "target_pct": 104.7,
+        "cost": 5.1
       },
       {
         "id": 52,
         "name": "Alysson",
         "team": "AVL",
-        "target_pct": 93.7,
+        "target_pct": 97.5,
         "cost": 4.9
+      },
+      {
+        "id": 334,
+        "name": "Muharemovi\u0107",
+        "team": "LEE",
+        "target_pct": 95.0,
+        "cost": 5.2
       },
       {
         "id": 86,
         "name": "Lewis-Potter",
         "team": "BRE",
-        "target_pct": 89.7,
+        "target_pct": 89.8,
         "cost": 5.5
       },
       {
-        "id": 566,
-        "name": "Silva",
-        "team": "BOU",
-        "target_pct": 86.6,
-        "cost": 5.1
+        "id": 4,
+        "name": "Gabriel",
+        "team": "ARS",
+        "target_pct": 85.2,
+        "cost": 8.1
       },
       {
         "id": 515,
         "name": "Maddison",
         "team": "TOT",
-        "target_pct": 81.7,
+        "target_pct": 84.3,
         "cost": 6.2
       }
     ],
     "imminent_falls": [
       {
-        "id": 461,
-        "name": "Tour\u00e9",
-        "team": "NEW",
-        "target_pct": -100.0,
-        "cost": 5.7
+        "id": 483,
+        "name": "Ndoye",
+        "team": "NFO",
+        "target_pct": -102.1,
+        "cost": 5.5
       },
       {
         "id": 233,
         "name": "Mykolenko",
         "team": "EVE",
-        "target_pct": -99.0,
+        "target_pct": -100.0,
         "cost": 4.6
-      },
-      {
-        "id": 304,
-        "name": "O'Shea",
-        "team": "IPS",
-        "target_pct": -99.0,
-        "cost": 4.0
-      },
-      {
-        "id": 228,
-        "name": "King",
-        "team": "EVE",
-        "target_pct": -98.9,
-        "cost": 4.5
-      },
-      {
-        "id": 136,
-        "name": "Welbeck",
-        "team": "CHE",
-        "target_pct": -98.5,
-        "cost": 5.8
       },
       {
         "id": 187,
         "name": "Eccles",
         "team": "COV",
-        "target_pct": -98.3,
+        "target_pct": -99.9,
         "cost": 4.8
-      },
-      {
-        "id": 156,
-        "name": "Neto",
-        "team": "CHE",
-        "target_pct": -97.1,
-        "cost": 6.6
       },
       {
         "id": 158,
         "name": "Gittens",
         "team": "CHE",
-        "target_pct": -96.2,
+        "target_pct": -97.6,
         "cost": 5.8
+      },
+      {
+        "id": 228,
+        "name": "King",
+        "team": "EVE",
+        "target_pct": -97.3,
+        "cost": 4.5
       },
       {
         "id": 608,
         "name": "Jebbison",
         "team": "BOU",
-        "target_pct": -95.9,
+        "target_pct": -97.2,
         "cost": 5.0
       },
       {
         "id": 76,
         "name": "T\u00f3th.A",
         "team": "BOU",
-        "target_pct": -95.6,
+        "target_pct": -96.6,
         "cost": 4.9
+      },
+      {
+        "id": 524,
+        "name": "Olusesi",
+        "team": "TOT",
+        "target_pct": -96.0,
+        "cost": 4.4
+      },
+      {
+        "id": 15,
+        "name": "\u00d8degaard",
+        "team": "ARS",
+        "target_pct": -95.1,
+        "cost": 6.7
+      },
+      {
+        "id": 544,
+        "name": "Xhaka",
+        "team": "SUN",
+        "target_pct": -95.1,
+        "cost": 5.3
       }
     ]
   },
@@ -451,53 +437,80 @@
       "name": "Wirtz",
       "team": "LIV",
       "position": "MID",
-      "form": 8.5,
-      "total_points": 67,
-      "cost": 7.7
+      "form": 11.0,
+      "total_points": 77,
+      "cost": 7.8
     },
     {
       "id": 295,
       "name": "McBurnie",
       "team": "HUL",
       "position": "FWD",
-      "form": 6.8,
-      "total_points": 63,
+      "form": 8.2,
+      "total_points": 69,
       "cost": 5.6
     },
     {
-      "id": 52,
-      "name": "Alysson",
-      "team": "AVL",
+      "id": 453,
+      "name": "Barnes",
+      "team": "NEW",
       "position": "MID",
-      "form": 6.5,
-      "total_points": 38,
-      "cost": 4.9
+      "form": 8.2,
+      "total_points": 75,
+      "cost": 6.2
+    },
+    {
+      "id": 60,
+      "name": "Hill",
+      "team": "BOU",
+      "position": "DEF",
+      "form": 7.5,
+      "total_points": 68,
+      "cost": 5.8
+    },
+    {
+      "id": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "form": 7.0,
+      "total_points": 53,
+      "cost": 6.2
     },
     {
       "id": 368,
       "name": "Szoboszlai",
       "team": "LIV",
       "position": "MID",
-      "form": 6.5,
-      "total_points": 48,
+      "form": 7.0,
+      "total_points": 50,
       "cost": 6.8
     },
     {
-      "id": 183,
-      "name": "Rudoni",
-      "team": "COV",
+      "id": 52,
+      "name": "Alysson",
+      "team": "AVL",
       "position": "MID",
-      "form": 6.0,
+      "form": 6.8,
+      "total_points": 39,
+      "cost": 4.9
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "form": 6.8,
       "total_points": 61,
-      "cost": 5.0
+      "cost": 7.9
     },
     {
       "id": 249,
       "name": "Barry",
       "team": "EVE",
       "position": "FWD",
-      "form": 5.8,
-      "total_points": 59,
+      "form": 6.2,
+      "total_points": 64,
       "cost": 5.7
     },
     {
@@ -505,36 +518,9 @@
       "name": "Okafor",
       "team": "LEE",
       "position": "MID",
-      "form": 5.8,
-      "total_points": 46,
+      "form": 6.2,
+      "total_points": 48,
       "cost": 5.8
-    },
-    {
-      "id": 60,
-      "name": "Hill",
-      "team": "BOU",
-      "position": "DEF",
-      "form": 5.5,
-      "total_points": 60,
-      "cost": 5.7
-    },
-    {
-      "id": 79,
-      "name": "Evanilson",
-      "team": "BOU",
-      "position": "FWD",
-      "form": 5.5,
-      "total_points": 74,
-      "cost": 6.7
-    },
-    {
-      "id": 87,
-      "name": "Ajer",
-      "team": "BRE",
-      "position": "DEF",
-      "form": 5.5,
-      "total_points": 62,
-      "cost": 4.5
     }
   ]
 }
