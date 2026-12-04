@@ -2,7 +2,9 @@
  "announced": [
   "gw12-t24",
   "gw12-done",
-  "gw13-t24"
+  "gw13-t24",
+  "gw14-t24",
+  "gw13-done"
  ],
  "flags": {
   "115": "a|None|",
