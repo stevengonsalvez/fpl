@@ -1,7 +1,7 @@
 {
   "gameweek": 15,
   "deadline_utc": "2026-12-12T13:30:00Z",
-  "captured_at_utc": "2026-12-05T13:04:53.448419+00:00",
+  "captured_at_utc": "2026-12-05T21:25:23.560245+00:00",
   "fixtures": [
     {
       "home": "FUL",
@@ -152,43 +152,57 @@
         "id": 449,
         "name": "Hall",
         "team": "NEW",
-        "target_pct": 119.7,
+        "target_pct": 125.3,
         "cost": 5.1
+      },
+      {
+        "id": 453,
+        "name": "Barnes",
+        "team": "NEW",
+        "target_pct": 120.3,
+        "cost": 6.3
       },
       {
         "id": 368,
         "name": "Szoboszlai",
         "team": "LIV",
-        "target_pct": 110.1,
+        "target_pct": 114.6,
         "cost": 6.8
       },
       {
         "id": 183,
         "name": "Rudoni",
         "team": "COV",
-        "target_pct": 107.7,
+        "target_pct": 113.6,
         "cost": 5.0
       },
       {
         "id": 115,
         "name": "De Cuyper",
         "team": "BHA",
-        "target_pct": 101.7,
+        "target_pct": 107.5,
         "cost": 5.6
       },
       {
         "id": 86,
         "name": "Lewis-Potter",
         "team": "BRE",
-        "target_pct": 89.7,
+        "target_pct": 91.1,
         "cost": 5.5
       },
       {
         "id": 5,
         "name": "J.Timber",
         "team": "ARS",
-        "target_pct": 86.8,
+        "target_pct": 88.0,
         "cost": 6.5
+      },
+      {
+        "id": 411,
+        "name": "Haaland",
+        "team": "MCI",
+        "target_pct": 86.5,
+        "cost": 15.7
       }
     ],
     "imminent_falls": [
@@ -196,70 +210,70 @@
         "id": 40,
         "name": "Rogers",
         "team": "CHE",
-        "target_pct": -161.3,
+        "target_pct": -198.6,
         "cost": 8.1
       },
       {
         "id": 668,
         "name": "Tutierov",
         "team": "SUN",
-        "target_pct": -160.1,
+        "target_pct": -160.3,
         "cost": 4.7
       },
       {
         "id": 268,
         "name": "King",
         "team": "FUL",
-        "target_pct": -126.2,
+        "target_pct": -133.2,
         "cost": 5.3
       },
       {
         "id": 286,
         "name": "Belloumi",
         "team": "HUL",
-        "target_pct": -118.9,
+        "target_pct": -120.9,
         "cost": 5.2
       },
       {
         "id": 650,
         "name": "Affengruber",
         "team": "FUL",
-        "target_pct": -111.2,
+        "target_pct": -115.5,
         "cost": 4.5
+      },
+      {
+        "id": 154,
+        "name": "Palmer",
+        "team": "CHE",
+        "target_pct": -113.9,
+        "cost": 9.6
+      },
+      {
+        "id": 316,
+        "name": "Emersonn",
+        "team": "IPS",
+        "target_pct": -110.4,
+        "cost": 5.4
       },
       {
         "id": 195,
         "name": "Simms",
         "team": "COV",
-        "target_pct": -108.2,
+        "target_pct": -110.3,
         "cost": 4.8
       },
       {
         "id": 557,
         "name": "Tzolis",
         "team": "ARS",
-        "target_pct": -106.7,
+        "target_pct": -108.4,
         "cost": 6.1
-      },
-      {
-        "id": 316,
-        "name": "Emersonn",
-        "team": "IPS",
-        "target_pct": -106.0,
-        "cost": 5.4
-      },
-      {
-        "id": 548,
-        "name": "Rigg",
-        "team": "SUN",
-        "target_pct": -105.5,
-        "cost": 4.8
       },
       {
         "id": 7,
         "name": "Lewis-Skelly",
         "team": "ARS",
-        "target_pct": -103.5,
+        "target_pct": -105.3,
         "cost": 5.3
       }
     ]
@@ -437,9 +451,18 @@
       "name": "Wirtz",
       "team": "LIV",
       "position": "MID",
-      "form": 9.0,
-      "total_points": 78,
+      "form": 9.2,
+      "total_points": 79,
       "cost": 7.9
+    },
+    {
+      "id": 52,
+      "name": "Alysson",
+      "team": "AVL",
+      "position": "MID",
+      "form": 6.6,
+      "total_points": 45,
+      "cost": 5.0
     },
     {
       "id": 295,
@@ -451,6 +474,24 @@
       "cost": 5.6
     },
     {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "form": 6.6,
+      "total_points": 70,
+      "cost": 6.2
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "form": 6.6,
+      "total_points": 68,
+      "cost": 11.6
+    },
+    {
       "id": 453,
       "name": "Barnes",
       "team": "NEW",
@@ -460,67 +501,40 @@
       "cost": 6.3
     },
     {
+      "id": 183,
+      "name": "Rudoni",
+      "team": "COV",
+      "position": "MID",
+      "form": 6.4,
+      "total_points": 69,
+      "cost": 5.0
+    },
+    {
       "id": 60,
       "name": "Hill",
       "team": "BOU",
       "position": "DEF",
-      "form": 6.0,
-      "total_points": 68,
+      "form": 6.2,
+      "total_points": 69,
       "cost": 5.8
     },
     {
-      "id": 271,
-      "name": "Muniz",
-      "team": "FUL",
-      "position": "FWD",
-      "form": 6.0,
-      "total_points": 36,
-      "cost": 5.3
-    },
-    {
-      "id": 368,
-      "name": "Szoboszlai",
-      "team": "LIV",
-      "position": "MID",
-      "form": 5.8,
-      "total_points": 51,
-      "cost": 6.8
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "team": "BRE",
-      "position": "MID",
-      "form": 5.6,
-      "total_points": 53,
-      "cost": 6.2
+      "id": 572,
+      "name": "Tzolakis",
+      "team": "HUL",
+      "position": "GK",
+      "form": 6.2,
+      "total_points": 74,
+      "cost": 4.7
     },
     {
       "id": 480,
       "name": "Gibbs-White",
       "team": "NFO",
       "position": "MID",
-      "form": 5.6,
-      "total_points": 62,
+      "form": 6.2,
+      "total_points": 65,
       "cost": 7.9
-    },
-    {
-      "id": 52,
-      "name": "Alysson",
-      "team": "AVL",
-      "position": "MID",
-      "form": 5.4,
-      "total_points": 39,
-      "cost": 5.0
-    },
-    {
-      "id": 249,
-      "name": "Barry",
-      "team": "EVE",
-      "position": "FWD",
-      "form": 5.0,
-      "total_points": 64,
-      "cost": 5.7
     }
   ]
 }
