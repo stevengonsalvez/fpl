@@ -1,7 +1,7 @@
 {
   "gameweek": 15,
   "deadline_utc": "2026-12-12T13:30:00Z",
-  "captured_at_utc": "2026-12-11T04:40:37.913524+00:00",
+  "captured_at_utc": "2026-12-11T21:46:40.246275+00:00",
   "fixtures": [
     {
       "home": "FUL",
@@ -149,111 +149,132 @@
   "price_changes": {
     "imminent_rises": [
       {
+        "id": 428,
+        "name": "Cunha",
+        "team": "MUN",
+        "target_pct": 118.3,
+        "cost": 7.7
+      },
+      {
         "id": 109,
         "name": "Verbruggen",
         "team": "BHA",
-        "target_pct": 97.7,
+        "target_pct": 109.1,
         "cost": 4.8
       },
       {
-        "id": 5,
-        "name": "J.Timber",
-        "team": "ARS",
-        "target_pct": 92.9,
-        "cost": 6.5
+        "id": 504,
+        "name": "Vuskovic",
+        "team": "BHA",
+        "target_pct": 102.0,
+        "cost": 5.4
       },
       {
         "id": 170,
         "name": "Emegha",
         "team": "CHE",
-        "target_pct": 91.7,
+        "target_pct": 94.9,
         "cost": 4.9
       },
       {
-        "id": 428,
-        "name": "Cunha",
-        "team": "MUN",
-        "target_pct": 90.6,
-        "cost": 7.7
+        "id": 5,
+        "name": "J.Timber",
+        "team": "ARS",
+        "target_pct": 94.8,
+        "cost": 6.5
       },
       {
         "id": 515,
         "name": "Maddison",
         "team": "TOT",
-        "target_pct": 86.6,
+        "target_pct": 90.2,
         "cost": 6.2
+      },
+      {
+        "id": 95,
+        "name": "O.Dango",
+        "team": "BRE",
+        "target_pct": 88.6,
+        "cost": 6.2
+      },
+      {
+        "id": 453,
+        "name": "Barnes",
+        "team": "NEW",
+        "target_pct": 84.5,
+        "cost": 6.4
       }
     ],
     "imminent_falls": [
       {
-        "id": 11,
-        "name": "Mosquera",
+        "id": 31,
+        "name": "Konsa",
         "team": "ARS",
-        "target_pct": -99.4,
-        "cost": 5.1
+        "target_pct": -119.4,
+        "cost": 4.8
       },
       {
-        "id": 111,
-        "name": "Steele",
-        "team": "BHA",
-        "target_pct": -99.0,
-        "cost": 3.9
-      },
-      {
-        "id": 556,
-        "name": "Targett",
-        "team": "HUL",
-        "target_pct": -98.8,
-        "cost": 3.9
+        "id": 627,
+        "name": "Barcola",
+        "team": "LIV",
+        "target_pct": -116.8,
+        "cost": 8.1
       },
       {
         "id": 51,
         "name": "George Hemmings",
         "team": "AVL",
-        "target_pct": -98.6,
+        "target_pct": -107.0,
         "cost": 4.3
       },
       {
-        "id": 247,
-        "name": "Hackney",
-        "team": "EVE",
-        "target_pct": -98.4,
-        "cost": 5.3
+        "id": 124,
+        "name": "Gro\u00df",
+        "team": "BHA",
+        "target_pct": -104.8,
+        "cost": 6.4
       },
       {
         "id": 562,
         "name": "Maeda",
         "team": "IPS",
-        "target_pct": -98.1,
+        "target_pct": -104.4,
         "cost": 5.2
       },
       {
-        "id": 555,
-        "name": "Matthews",
-        "team": "CRY",
-        "target_pct": -97.9,
-        "cost": 4.0
+        "id": 400,
+        "name": "Doku",
+        "team": "MCI",
+        "target_pct": -103.8,
+        "cost": 7.5
       },
       {
-        "id": 564,
-        "name": "Scherpen",
-        "team": "IPS",
-        "target_pct": -97.8,
-        "cost": 4.4
+        "id": 237,
+        "name": "Ndiaye",
+        "team": "MCI",
+        "target_pct": -102.9,
+        "cost": 5.7
       },
       {
-        "id": 3,
-        "name": "Meslier",
+        "id": 111,
+        "name": "Steele",
+        "team": "BHA",
+        "target_pct": -102.7,
+        "cost": 3.9
+      },
+      {
+        "id": 427,
+        "name": "Mbeumo",
+        "team": "MUN",
+        "target_pct": -102.3,
+        "cost": 7.7
+      },
+      {
+        "id": 11,
+        "name": "Mosquera",
         "team": "ARS",
-        "target_pct": -97.7,
-        "cost": 4.9
-      },
-      {
-        "id": 251,
-        "name": "Lecomte",
-        "team": "FUL",
-        "target_pct": -96.9,
-        "cost": 4.0
+        "target_pct": -101.5,
+        "cost": 5.1
       }
     ]
   },
