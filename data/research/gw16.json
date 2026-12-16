@@ -1,7 +1,7 @@
 {
   "gameweek": 16,
   "deadline_utc": "2026-12-19T11:00:00Z",
-  "captured_at_utc": "2026-12-15T06:19:33.364539+00:00",
+  "captured_at_utc": "2026-12-16T02:32:52.496253+00:00",
   "fixtures": [
     {
       "home": "BRE",
@@ -152,101 +152,101 @@
         "id": 5,
         "name": "J.Timber",
         "team": "ARS",
-        "target_pct": 93.7,
+        "target_pct": 93.1,
         "cost": 6.5
       },
       {
         "id": 515,
         "name": "Maddison",
         "team": "TOT",
-        "target_pct": 92.3,
+        "target_pct": 89.7,
         "cost": 6.2
       },
       {
-        "id": 502,
-        "name": "Robertson",
-        "team": "TOT",
-        "target_pct": 81.1,
-        "cost": 4.3
+        "id": 362,
+        "name": "Jacquet",
+        "team": "LIV",
+        "target_pct": 82.1,
+        "cost": 5.2
       },
       {
-        "id": 170,
-        "name": "Emegha",
-        "team": "CHE",
-        "target_pct": 80.7,
-        "cost": 4.9
+        "id": 106,
+        "name": "Thiago",
+        "team": "BRE",
+        "target_pct": 81.0,
+        "cost": 7.7
       }
     ],
     "imminent_falls": [
       {
-        "id": 355,
-        "name": "Davies",
-        "team": "LIV",
-        "target_pct": -99.3,
-        "cost": 4.0
-      },
-      {
-        "id": 625,
-        "name": "Cairns",
-        "team": "LEE",
-        "target_pct": -99.0,
-        "cost": 4.0
-      },
-      {
-        "id": 208,
-        "name": "Sarr",
-        "team": "CRY",
-        "target_pct": -98.7,
-        "cost": 6.2
+        "id": 649,
+        "name": "Maitland-Niles",
+        "team": "EVE",
+        "target_pct": -100.0,
+        "cost": 4.4
       },
       {
         "id": 318,
         "name": "Philogene",
         "team": "IPS",
-        "target_pct": -98.5,
+        "target_pct": -99.6,
+        "cost": 5.4
+      },
+      {
+        "id": 208,
+        "name": "Sarr",
+        "team": "CRY",
+        "target_pct": -99.1,
+        "cost": 6.2
+      },
+      {
+        "id": 315,
+        "name": "Fatawu",
+        "team": "IPS",
+        "target_pct": -98.3,
         "cost": 5.4
       },
       {
         "id": 3,
         "name": "Meslier",
         "team": "ARS",
-        "target_pct": -97.1,
+        "target_pct": -97.8,
         "cost": 4.9
       },
       {
         "id": 395,
         "name": "Lewis",
         "team": "MCI",
-        "target_pct": -96.4,
+        "target_pct": -97.4,
         "cost": 4.3
-      },
-      {
-        "id": 315,
-        "name": "Fatawu",
-        "team": "IPS",
-        "target_pct": -96.0,
-        "cost": 5.4
-      },
-      {
-        "id": 633,
-        "name": "Ahanor",
-        "team": "CRY",
-        "target_pct": -95.9,
-        "cost": 4.5
-      },
-      {
-        "id": 649,
-        "name": "Maitland-Niles",
-        "team": "EVE",
-        "target_pct": -95.6,
-        "cost": 4.4
       },
       {
         "id": 172,
         "name": "Wilson",
         "team": "COV",
-        "target_pct": -94.1,
+        "target_pct": -95.3,
         "cost": 4.4
+      },
+      {
+        "id": 305,
+        "name": "Davis",
+        "team": "IPS",
+        "target_pct": -94.0,
+        "cost": 4.0
+      },
+      {
+        "id": 417,
+        "name": "Dalot",
+        "team": "MUN",
+        "target_pct": -93.2,
+        "cost": 4.7
+      },
+      {
+        "id": 387,
+        "name": "O'Reilly",
+        "team": "MCI",
+        "target_pct": -92.5,
+        "cost": 6.2
       }
     ]
   },
@@ -263,13 +263,13 @@
       "clean": true
     },
     {
-      "id": 31,
-      "name": "Konsa",
+      "id": 4,
+      "name": "Gabriel",
       "team": "ARS",
       "position": "DEF",
       "is_starter": true,
       "status": "a",
-      "chance": 100,
+      "chance": null,
       "news": "",
       "clean": true
     },
@@ -285,9 +285,9 @@
       "clean": true
     },
     {
-      "id": 4,
-      "name": "Gabriel",
-      "team": "ARS",
+      "id": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
       "position": "DEF",
       "is_starter": true,
       "status": "a",
@@ -340,6 +340,17 @@
       "clean": true
     },
     {
+      "id": 138,
+      "name": "Kostoulas",
+      "team": "BHA",
+      "position": "FWD",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
       "id": 79,
       "name": "Evanilson",
       "team": "BOU",
@@ -362,17 +373,6 @@
       "clean": true
     },
     {
-      "id": 138,
-      "name": "Kostoulas",
-      "team": "BHA",
-      "position": "FWD",
-      "is_starter": true,
-      "status": "a",
-      "chance": null,
-      "news": "",
-      "clean": true
-    },
-    {
       "id": 302,
       "name": "Button",
       "team": "IPS",
@@ -384,13 +384,13 @@
       "clean": true
     },
     {
-      "id": 115,
-      "name": "De Cuyper",
-      "team": "BHA",
+      "id": 31,
+      "name": "Konsa",
+      "team": "ARS",
       "position": "DEF",
       "is_starter": false,
       "status": "a",
-      "chance": null,
+      "chance": 100,
       "news": "",
       "clean": true
     },
