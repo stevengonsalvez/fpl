@@ -1,7 +1,7 @@
 {
   "gameweek": 16,
   "deadline_utc": "2026-12-19T11:00:00Z",
-  "captured_at_utc": "2026-12-17T02:41:53.341601+00:00",
+  "captured_at_utc": "2026-12-17T09:25:34.647308+00:00",
   "fixtures": [
     {
       "home": "BRE",
@@ -59,31 +59,31 @@
       "id": 411,
       "name": "Haaland",
       "team": "MCI",
-      "predicted_eo_pct": 157.6
+      "predicted_eo_pct": 159.2
     },
     {
       "id": 115,
       "name": "De Cuyper",
       "team": "BHA",
-      "predicted_eo_pct": 52.7
+      "predicted_eo_pct": 52.8
     },
     {
       "id": 124,
       "name": "Gro\u00df",
       "team": "BHA",
-      "predicted_eo_pct": 48.2
+      "predicted_eo_pct": 48.5
     },
     {
       "id": 40,
       "name": "Rogers",
       "team": "CHE",
-      "predicted_eo_pct": 42.9
+      "predicted_eo_pct": 43.1
     },
     {
       "id": 1,
       "name": "Raya",
       "team": "ARS",
-      "predicted_eo_pct": 42.6
+      "predicted_eo_pct": 42.5
     },
     {
       "id": 366,
@@ -95,19 +95,19 @@
       "id": 8,
       "name": "Calafiori",
       "team": "ARS",
-      "predicted_eo_pct": 39.9
-    },
-    {
-      "id": 79,
-      "name": "Evanilson",
-      "team": "BOU",
-      "predicted_eo_pct": 38.6
+      "predicted_eo_pct": 39.8
     },
     {
       "id": 68,
       "name": "Tavernier",
       "team": "BOU",
-      "predicted_eo_pct": 36.8
+      "predicted_eo_pct": 37.1
+    },
+    {
+      "id": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "predicted_eo_pct": 36.1
     },
     {
       "id": 166,
@@ -119,19 +119,19 @@
       "id": 4,
       "name": "Gabriel",
       "team": "ARS",
-      "predicted_eo_pct": 29.4
+      "predicted_eo_pct": 29.5
     },
     {
       "id": 346,
       "name": "Calvert-Lewin",
       "team": "LEE",
-      "predicted_eo_pct": 28.4
+      "predicted_eo_pct": 28.8
     },
     {
       "id": 379,
       "name": "Isak",
       "team": "LIV",
-      "predicted_eo_pct": 28.0
+      "predicted_eo_pct": 27.9
     },
     {
       "id": 453,
@@ -143,7 +143,7 @@
       "id": 426,
       "name": "B.Fernandes",
       "team": "MUN",
-      "predicted_eo_pct": 21.6
+      "predicted_eo_pct": 21.5
     }
   ],
   "price_changes": {
@@ -152,28 +152,28 @@
         "id": 5,
         "name": "J.Timber",
         "team": "ARS",
-        "target_pct": 92.9,
+        "target_pct": 93.0,
         "cost": 6.5
       },
       {
         "id": 515,
         "name": "Maddison",
         "team": "TOT",
-        "target_pct": 88.2,
+        "target_pct": 87.9,
         "cost": 6.2
       },
       {
         "id": 362,
         "name": "Jacquet",
         "team": "LIV",
-        "target_pct": 84.3,
+        "target_pct": 84.8,
         "cost": 5.2
       },
       {
         "id": 106,
         "name": "Thiago",
         "team": "BRE",
-        "target_pct": 83.6,
+        "target_pct": 84.1,
         "cost": 7.7
       }
     ],
@@ -182,14 +182,14 @@
         "id": 208,
         "name": "Sarr",
         "team": "CRY",
-        "target_pct": -99.5,
+        "target_pct": -99.6,
         "cost": 6.2
       },
       {
         "id": 305,
         "name": "Davis",
         "team": "IPS",
-        "target_pct": -98.2,
+        "target_pct": -99.1,
         "cost": 4.0
       },
       {
@@ -210,42 +210,42 @@
         "id": 172,
         "name": "Wilson",
         "team": "COV",
-        "target_pct": -96.0,
+        "target_pct": -96.1,
         "cost": 4.4
       },
       {
         "id": 417,
         "name": "Dalot",
         "team": "MUN",
-        "target_pct": -95.6,
+        "target_pct": -95.9,
         "cost": 4.7
       },
       {
         "id": 387,
         "name": "O'Reilly",
         "team": "MCI",
-        "target_pct": -92.8,
+        "target_pct": -92.9,
         "cost": 6.2
       },
       {
         "id": 633,
         "name": "Ahanor",
         "team": "CRY",
-        "target_pct": -92.6,
+        "target_pct": -91.9,
         "cost": 4.5
       },
       {
         "id": 390,
         "name": "R\u00faben",
         "team": "MCI",
-        "target_pct": -90.5,
+        "target_pct": -90.7,
         "cost": 5.5
       },
       {
         "id": 654,
         "name": "Graham",
         "team": "EVE",
-        "target_pct": -89.7,
+        "target_pct": -89.9,
         "cost": 4.4
       }
     ]
