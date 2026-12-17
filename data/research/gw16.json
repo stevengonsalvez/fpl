@@ -1,7 +1,7 @@
 {
   "gameweek": 16,
   "deadline_utc": "2026-12-19T11:00:00Z",
-  "captured_at_utc": "2026-12-17T15:58:40.922977+00:00",
+  "captured_at_utc": "2026-12-17T20:28:51.431247+00:00",
   "fixtures": [
     {
       "home": "BRE",
@@ -159,22 +159,29 @@
         "id": 515,
         "name": "Maddison",
         "team": "TOT",
-        "target_pct": 87.4,
+        "target_pct": 86.9,
         "cost": 6.2
       },
       {
         "id": 362,
         "name": "Jacquet",
         "team": "LIV",
-        "target_pct": 85.6,
+        "target_pct": 86.6,
         "cost": 5.2
       },
       {
         "id": 106,
         "name": "Thiago",
         "team": "BRE",
-        "target_pct": 85.2,
+        "target_pct": 86.4,
         "cost": 7.7
+      },
+      {
+        "id": 79,
+        "name": "Evanilson",
+        "team": "BOU",
+        "target_pct": 84.1,
+        "cost": 6.7
       }
     ],
     "imminent_falls": [
@@ -182,14 +189,14 @@
         "id": 305,
         "name": "Davis",
         "team": "IPS",
-        "target_pct": -100.9,
+        "target_pct": -102.5,
         "cost": 4.0
       },
       {
         "id": 208,
         "name": "Sarr",
         "team": "CRY",
-        "target_pct": -99.7,
+        "target_pct": -99.9,
         "cost": 6.2
       },
       {
@@ -203,50 +210,50 @@
         "id": 417,
         "name": "Dalot",
         "team": "MUN",
-        "target_pct": -96.8,
+        "target_pct": -97.7,
         "cost": 4.7
       },
       {
         "id": 3,
         "name": "Meslier",
         "team": "ARS",
-        "target_pct": -96.6,
+        "target_pct": -96.9,
         "cost": 4.9
       },
       {
         "id": 172,
         "name": "Wilson",
         "team": "COV",
-        "target_pct": -96.2,
+        "target_pct": -96.6,
         "cost": 4.4
       },
       {
         "id": 387,
         "name": "O'Reilly",
         "team": "MCI",
-        "target_pct": -93.0,
+        "target_pct": -93.2,
         "cost": 6.2
       },
       {
         "id": 390,
         "name": "R\u00faben",
         "team": "MCI",
-        "target_pct": -91.2,
+        "target_pct": -91.6,
         "cost": 5.5
-      },
-      {
-        "id": 633,
-        "name": "Ahanor",
-        "team": "CRY",
-        "target_pct": -90.6,
-        "cost": 4.5
       },
       {
         "id": 654,
         "name": "Graham",
         "team": "EVE",
-        "target_pct": -90.3,
+        "target_pct": -91.1,
         "cost": 4.4
+      },
+      {
+        "id": 473,
+        "name": "Aina",
+        "team": "NFO",
+        "target_pct": -90.9,
+        "cost": 4.1
       }
     ]
   },
