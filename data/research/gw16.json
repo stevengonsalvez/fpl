@@ -1,7 +1,7 @@
 {
   "gameweek": 16,
   "deadline_utc": "2026-12-19T11:00:00Z",
-  "captured_at_utc": "2026-12-18T04:38:02.657587+00:00",
+  "captured_at_utc": "2026-12-18T10:59:45.242068+00:00",
   "fixtures": [
     {
       "home": "BRE",
@@ -149,6 +149,13 @@
   "price_changes": {
     "imminent_rises": [
       {
+        "id": 79,
+        "name": "Evanilson",
+        "team": "BOU",
+        "target_pct": 103.5,
+        "cost": 6.7
+      },
+      {
         "id": 5,
         "name": "J.Timber",
         "team": "ARS",
@@ -156,118 +163,111 @@
         "cost": 6.5
       },
       {
-        "id": 79,
-        "name": "Evanilson",
-        "team": "BOU",
-        "target_pct": 92.8,
-        "cost": 6.7
-      },
-      {
         "id": 106,
         "name": "Thiago",
         "team": "BRE",
-        "target_pct": 87.8,
+        "target_pct": 89.7,
         "cost": 7.7
       },
       {
         "id": 362,
         "name": "Jacquet",
         "team": "LIV",
-        "target_pct": 87.7,
+        "target_pct": 88.9,
         "cost": 5.2
-      },
-      {
-        "id": 515,
-        "name": "Maddison",
-        "team": "TOT",
-        "target_pct": 86.3,
-        "cost": 6.2
       },
       {
         "id": 124,
         "name": "Gro\u00df",
         "team": "BHA",
-        "target_pct": 82.5,
+        "target_pct": 87.8,
         "cost": 6.3
+      },
+      {
+        "id": 515,
+        "name": "Maddison",
+        "team": "TOT",
+        "target_pct": 85.7,
+        "cost": 6.2
       },
       {
         "id": 504,
         "name": "Vuskovic",
         "team": "BHA",
-        "target_pct": 81.3,
+        "target_pct": 85.5,
         "cost": 5.5
       }
     ],
     "imminent_falls": [
       {
-        "id": 395,
-        "name": "Lewis",
-        "team": "MCI",
-        "target_pct": -98.5,
-        "cost": 4.3
-      },
-      {
         "id": 417,
         "name": "Dalot",
         "team": "MUN",
-        "target_pct": -98.4,
+        "target_pct": -99.5,
         "cost": 4.7
+      },
+      {
+        "id": 395,
+        "name": "Lewis",
+        "team": "MCI",
+        "target_pct": -99.1,
+        "cost": 4.3
       },
       {
         "id": 3,
         "name": "Meslier",
         "team": "ARS",
-        "target_pct": -96.9,
+        "target_pct": -97.4,
         "cost": 4.9
       },
       {
         "id": 172,
         "name": "Wilson",
         "team": "COV",
-        "target_pct": -96.9,
-        "cost": 4.4
-      },
-      {
-        "id": 387,
-        "name": "O'Reilly",
-        "team": "MCI",
-        "target_pct": -93.4,
-        "cost": 6.2
-      },
-      {
-        "id": 390,
-        "name": "R\u00faben",
-        "team": "MCI",
-        "target_pct": -92.0,
-        "cost": 5.5
-      },
-      {
-        "id": 473,
-        "name": "Aina",
-        "team": "NFO",
-        "target_pct": -91.7,
-        "cost": 4.1
-      },
-      {
-        "id": 633,
-        "name": "Ahanor",
-        "team": "CRY",
-        "target_pct": -91.2,
-        "cost": 4.5
-      },
-      {
-        "id": 654,
-        "name": "Graham",
-        "team": "EVE",
-        "target_pct": -91.0,
+        "target_pct": -97.2,
         "cost": 4.4
       },
       {
         "id": 268,
         "name": "King",
         "team": "FUL",
-        "target_pct": -90.1,
+        "target_pct": -93.7,
         "cost": 5.2
+      },
+      {
+        "id": 387,
+        "name": "O'Reilly",
+        "team": "MCI",
+        "target_pct": -93.7,
+        "cost": 6.2
+      },
+      {
+        "id": 473,
+        "name": "Aina",
+        "team": "NFO",
+        "target_pct": -92.6,
+        "cost": 4.1
+      },
+      {
+        "id": 390,
+        "name": "R\u00faben",
+        "team": "MCI",
+        "target_pct": -92.3,
+        "cost": 5.5
+      },
+      {
+        "id": 654,
+        "name": "Graham",
+        "team": "EVE",
+        "target_pct": -91.3,
+        "cost": 4.4
+      },
+      {
+        "id": 356,
+        "name": "Virgil",
+        "team": "LIV",
+        "target_pct": -88.5,
+        "cost": 6.5
       }
     ]
   },
