@@ -1,7 +1,7 @@
 {
   "gameweek": 17,
   "deadline_utc": "2026-12-26T11:00:00Z",
-  "captured_at_utc": "2026-12-20T08:38:20.537770+00:00",
+  "captured_at_utc": "2026-12-20T15:07:50.176754+00:00",
   "fixtures": [
     {
       "home": "AVL",
@@ -152,36 +152,57 @@
         "id": 156,
         "name": "Neto",
         "team": "CHE",
-        "target_pct": 99.2,
+        "target_pct": 100.6,
         "cost": 6.5
       },
       {
         "id": 5,
         "name": "J.Timber",
         "team": "ARS",
-        "target_pct": 93.4,
+        "target_pct": 93.6,
         "cost": 6.5
       },
       {
         "id": 15,
         "name": "\u00d8degaard",
         "team": "ARS",
-        "target_pct": 88.4,
+        "target_pct": 91.8,
         "cost": 6.7
       },
       {
         "id": 6,
         "name": "Saliba",
         "team": "ARS",
-        "target_pct": 84.1,
+        "target_pct": 84.8,
         "cost": 5.9
+      },
+      {
+        "id": 346,
+        "name": "Calvert-Lewin",
+        "team": "LEE",
+        "target_pct": 83.7,
+        "cost": 6.4
       },
       {
         "id": 60,
         "name": "Hill",
         "team": "BOU",
-        "target_pct": 80.0,
+        "target_pct": 81.7,
         "cost": 5.9
+      },
+      {
+        "id": 109,
+        "name": "Verbruggen",
+        "team": "BHA",
+        "target_pct": 80.7,
+        "cost": 4.9
+      },
+      {
+        "id": 515,
+        "name": "Maddison",
+        "team": "TOT",
+        "target_pct": 80.0,
+        "cost": 6.2
       }
     ],
     "imminent_falls": [
@@ -189,22 +210,22 @@
         "id": 295,
         "name": "McBurnie",
         "team": "HUL",
-        "target_pct": -102.6,
+        "target_pct": -106.4,
         "cost": 5.6
-      },
-      {
-        "id": 654,
-        "name": "Graham",
-        "team": "EVE",
-        "target_pct": -99.5,
-        "cost": 4.4
       },
       {
         "id": 399,
         "name": "Cherki",
         "team": "MCI",
-        "target_pct": -99.5,
+        "target_pct": -101.0,
         "cost": 7.5
+      },
+      {
+        "id": 654,
+        "name": "Graham",
+        "team": "EVE",
+        "target_pct": -100.2,
+        "cost": 4.4
       },
       {
         "id": 390,
@@ -217,42 +238,42 @@
         "id": 576,
         "name": "Stroud",
         "team": "HUL",
-        "target_pct": -97.9,
-        "cost": 4.9
-      },
-      {
-        "id": 3,
-        "name": "Meslier",
-        "team": "ARS",
-        "target_pct": -97.5,
+        "target_pct": -98.5,
         "cost": 4.9
       },
       {
         "id": 619,
         "name": "Palacios",
         "team": "IPS",
-        "target_pct": -96.4,
+        "target_pct": -98.1,
         "cost": 5.0
       },
       {
         "id": 398,
         "name": "Foden",
         "team": "MCI",
-        "target_pct": -96.2,
+        "target_pct": -97.1,
         "cost": 6.8
       },
       {
         "id": 522,
         "name": "Gray",
         "team": "TOT",
-        "target_pct": -95.8,
+        "target_pct": -97.0,
+        "cost": 4.9
+      },
+      {
+        "id": 3,
+        "name": "Meslier",
+        "team": "ARS",
+        "target_pct": -96.1,
         "cost": 4.9
       },
       {
         "id": 427,
         "name": "Mbeumo",
         "team": "MUN",
-        "target_pct": -94.9,
+        "target_pct": -95.7,
         "cost": 7.6
       }
     ]
@@ -480,6 +501,15 @@
       "cost": 5.9
     },
     {
+      "id": 211,
+      "name": "Yeremy",
+      "team": "CRY",
+      "position": "MID",
+      "form": 5.8,
+      "total_points": 63,
+      "cost": 5.5
+    },
+    {
       "id": 295,
       "name": "McBurnie",
       "team": "HUL",
@@ -505,15 +535,6 @@
       "form": 5.7,
       "total_points": 74,
       "cost": 5.3
-    },
-    {
-      "id": 86,
-      "name": "Lewis-Potter",
-      "team": "BRE",
-      "position": "MID",
-      "form": 5.7,
-      "total_points": 73,
-      "cost": 5.7
     }
   ]
 }
