@@ -1,7 +1,7 @@
 {
   "gameweek": 17,
   "deadline_utc": "2026-12-26T11:00:00Z",
-  "captured_at_utc": "2026-12-25T08:45:22.940324+00:00",
+  "captured_at_utc": "2026-12-25T16:21:01.184068+00:00",
   "fixtures": [
     {
       "home": "AVL",
@@ -159,15 +159,22 @@
         "id": 515,
         "name": "Maddison",
         "team": "TOT",
-        "target_pct": 85.3,
+        "target_pct": 86.1,
         "cost": 6.2
       },
       {
         "id": 6,
         "name": "Saliba",
         "team": "ARS",
-        "target_pct": 82.9,
+        "target_pct": 83.3,
         "cost": 5.9
+      },
+      {
+        "id": 4,
+        "name": "Gabriel",
+        "team": "ARS",
+        "target_pct": 81.2,
+        "cost": 8.3
       }
     ],
     "imminent_falls": [
@@ -175,71 +182,71 @@
         "id": 492,
         "name": "Awoniyi",
         "team": "COV",
-        "target_pct": -99.5,
+        "target_pct": -100.5,
         "cost": 5.4
+      },
+      {
+        "id": 94,
+        "name": "Schade",
+        "team": "BRE",
+        "target_pct": -100.1,
+        "cost": 5.8
+      },
+      {
+        "id": 388,
+        "name": "Gu\u00e9hi",
+        "team": "MCI",
+        "target_pct": -99.1,
+        "cost": 5.9
       },
       {
         "id": 454,
         "name": "Elanga",
         "team": "NEW",
-        "target_pct": -97.1,
+        "target_pct": -98.8,
         "cost": 6.0
       },
       {
         "id": 3,
         "name": "Meslier",
         "team": "ARS",
-        "target_pct": -96.9,
+        "target_pct": -98.1,
         "cost": 4.9
-      },
-      {
-        "id": 388,
-        "name": "Gu\u00e9hi",
-        "team": "MCI",
-        "target_pct": -96.9,
-        "cost": 5.9
-      },
-      {
-        "id": 671,
-        "name": "Gunter",
-        "team": "TOT",
-        "target_pct": -96.6,
-        "cost": 4.0
-      },
-      {
-        "id": 224,
-        "name": "Nketiah",
-        "team": "CRY",
-        "target_pct": -96.2,
-        "cost": 5.3
       },
       {
         "id": 41,
         "name": "Buend\u00eda",
         "team": "AVL",
-        "target_pct": -95.2,
+        "target_pct": -97.8,
         "cost": 5.7
       },
       {
-        "id": 606,
-        "name": "Rowe",
-        "team": "AVL",
-        "target_pct": -94.8,
+        "id": 224,
+        "name": "Nketiah",
+        "team": "CRY",
+        "target_pct": -97.2,
+        "cost": 5.3
+      },
+      {
+        "id": 671,
+        "name": "Gunter",
+        "team": "TOT",
+        "target_pct": -95.6,
         "cost": 4.0
       },
       {
         "id": 29,
         "name": "M.Bizot",
         "team": "AVL",
-        "target_pct": -94.2,
+        "target_pct": -95.4,
         "cost": 4.5
       },
       {
-        "id": 94,
-        "name": "Schade",
-        "team": "BRE",
-        "target_pct": -94.1,
-        "cost": 5.8
+        "id": 606,
+        "name": "Rowe",
+        "team": "AVL",
+        "target_pct": -95.4,
+        "cost": 4.0
       }
     ]
   },
