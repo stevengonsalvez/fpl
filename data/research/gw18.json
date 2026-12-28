@@ -1,7 +1,7 @@
 {
   "gameweek": 18,
   "deadline_utc": "2026-12-29T18:00:00Z",
-  "captured_at_utc": "2026-12-28T09:30:55.305772+00:00",
+  "captured_at_utc": "2026-12-28T20:40:04.376151+00:00",
   "fixtures": [
     {
       "home": "HUL",
@@ -149,46 +149,60 @@
   "price_changes": {
     "imminent_rises": [
       {
-        "id": 88,
-        "name": "Kayode",
-        "team": "BRE",
-        "target_pct": 96.0,
-        "cost": 4.5
-      },
-      {
         "id": 6,
         "name": "Saliba",
         "team": "ARS",
-        "target_pct": 93.7,
+        "target_pct": 101.7,
         "cost": 5.9
+      },
+      {
+        "id": 88,
+        "name": "Kayode",
+        "team": "BRE",
+        "target_pct": 101.4,
+        "cost": 4.5
       },
       {
         "id": 572,
         "name": "Tzolakis",
         "team": "HUL",
-        "target_pct": 90.4,
+        "target_pct": 95.7,
         "cost": 4.7
-      },
-      {
-        "id": 5,
-        "name": "J.Timber",
-        "team": "ARS",
-        "target_pct": 82.9,
-        "cost": 6.5
-      },
-      {
-        "id": 385,
-        "name": "Trafford",
-        "team": "LEE",
-        "target_pct": 81.5,
-        "cost": 5.2
       },
       {
         "id": 504,
         "name": "Vuskovic",
         "team": "BHA",
-        "target_pct": 80.2,
+        "target_pct": 87.4,
         "cost": 5.6
+      },
+      {
+        "id": 115,
+        "name": "De Cuyper",
+        "team": "BHA",
+        "target_pct": 86.8,
+        "cost": 5.8
+      },
+      {
+        "id": 385,
+        "name": "Trafford",
+        "team": "LEE",
+        "target_pct": 83.2,
+        "cost": 5.2
+      },
+      {
+        "id": 5,
+        "name": "J.Timber",
+        "team": "ARS",
+        "target_pct": 81.5,
+        "cost": 6.5
+      },
+      {
+        "id": 426,
+        "name": "B.Fernandes",
+        "team": "MUN",
+        "target_pct": 80.7,
+        "cost": 11.7
       }
     ],
     "imminent_falls": [
@@ -196,70 +210,70 @@
         "id": 242,
         "name": "George",
         "team": "EVE",
-        "target_pct": -100.6,
+        "target_pct": -109.2,
         "cost": 5.5
       },
       {
         "id": 569,
         "name": "Gonzalo",
         "team": "FUL",
-        "target_pct": -100.6,
+        "target_pct": -105.3,
         "cost": 5.6
       },
       {
         "id": 606,
         "name": "Rowe",
         "team": "AVL",
-        "target_pct": -100.1,
+        "target_pct": -101.4,
         "cost": 4.0
-      },
-      {
-        "id": 535,
-        "name": "Alderete",
-        "team": "SUN",
-        "target_pct": -99.6,
-        "cost": 4.8
       },
       {
         "id": 327,
         "name": "Bijol",
         "team": "LEE",
-        "target_pct": -99.1,
+        "target_pct": -101.3,
         "cost": 4.9
+      },
+      {
+        "id": 535,
+        "name": "Alderete",
+        "team": "SUN",
+        "target_pct": -101.1,
+        "cost": 4.8
       },
       {
         "id": 212,
         "name": "Hughes",
         "team": "CRY",
-        "target_pct": -98.3,
+        "target_pct": -100.6,
         "cost": 4.2
-      },
-      {
-        "id": 603,
-        "name": "Lienou",
-        "team": "LEE",
-        "target_pct": -96.7,
-        "cost": 4.0
-      },
-      {
-        "id": 495,
-        "name": "Austin",
-        "team": "TOT",
-        "target_pct": -96.7,
-        "cost": 4.0
       },
       {
         "id": 313,
         "name": "Clarke",
         "team": "IPS",
-        "target_pct": -96.1,
+        "target_pct": -99.3,
         "cost": 5.2
+      },
+      {
+        "id": 603,
+        "name": "Lienou",
+        "team": "LEE",
+        "target_pct": -98.5,
+        "cost": 4.0
+      },
+      {
+        "id": 644,
+        "name": "Timber",
+        "team": "CRY",
+        "target_pct": -98.3,
+        "cost": 4.9
       },
       {
         "id": 447,
         "name": "Botman",
         "team": "NEW",
-        "target_pct": -95.8,
+        "target_pct": -98.1,
         "cost": 5.0
       }
     ]
@@ -277,13 +291,13 @@
       "clean": true
     },
     {
-      "id": 31,
-      "name": "Konsa",
+      "id": 4,
+      "name": "Gabriel",
       "team": "ARS",
       "position": "DEF",
       "is_starter": true,
       "status": "a",
-      "chance": 100,
+      "chance": null,
       "news": "",
       "clean": true
     },
@@ -299,9 +313,9 @@
       "clean": true
     },
     {
-      "id": 4,
-      "name": "Gabriel",
-      "team": "ARS",
+      "id": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
       "position": "DEF",
       "is_starter": true,
       "status": "a",
@@ -354,6 +368,17 @@
       "clean": true
     },
     {
+      "id": 138,
+      "name": "Kostoulas",
+      "team": "BHA",
+      "position": "FWD",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
       "id": 79,
       "name": "Evanilson",
       "team": "BOU",
@@ -376,17 +401,6 @@
       "clean": true
     },
     {
-      "id": 138,
-      "name": "Kostoulas",
-      "team": "BHA",
-      "position": "FWD",
-      "is_starter": true,
-      "status": "a",
-      "chance": null,
-      "news": "",
-      "clean": true
-    },
-    {
       "id": 302,
       "name": "Button",
       "team": "IPS",
@@ -398,13 +412,13 @@
       "clean": true
     },
     {
-      "id": 115,
-      "name": "De Cuyper",
-      "team": "BHA",
+      "id": 31,
+      "name": "Konsa",
+      "team": "ARS",
       "position": "DEF",
       "is_starter": false,
       "status": "a",
-      "chance": null,
+      "chance": 100,
       "news": "",
       "clean": true
     },
@@ -442,6 +456,15 @@
       "cost": 15.9
     },
     {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "form": 8.2,
+      "total_points": 92,
+      "cost": 11.7
+    },
+    {
       "id": 453,
       "name": "Barnes",
       "team": "NEW",
@@ -449,15 +472,6 @@
       "form": 8.2,
       "total_points": 100,
       "cost": 6.7
-    },
-    {
-      "id": 426,
-      "name": "B.Fernandes",
-      "team": "MUN",
-      "position": "MID",
-      "form": 7.5,
-      "total_points": 92,
-      "cost": 11.7
     },
     {
       "id": 52,
@@ -469,22 +483,22 @@
       "cost": 5.1
     },
     {
+      "id": 166,
+      "name": "N.Jackson",
+      "team": "AVL",
+      "position": "FWD",
+      "form": 6.8,
+      "total_points": 92,
+      "cost": 7.0
+    },
+    {
       "id": 53,
       "name": "Manzambi",
       "team": "AVL",
       "position": "MID",
-      "form": 7.0,
+      "form": 6.6,
       "total_points": 83,
       "cost": 6.3
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "team": "BRE",
-      "position": "MID",
-      "form": 6.7,
-      "total_points": 69,
-      "cost": 6.4
     },
     {
       "id": 115,
