@@ -1,7 +1,7 @@
 {
   "gameweek": 18,
   "deadline_utc": "2026-12-29T18:00:00Z",
-  "captured_at_utc": "2026-12-29T03:31:27.519486+00:00",
+  "captured_at_utc": "2026-12-29T12:07:19.889296+00:00",
   "fixtures": [
     {
       "home": "HUL",
@@ -152,129 +152,143 @@
         "id": 572,
         "name": "Tzolakis",
         "team": "HUL",
-        "target_pct": 98.4,
+        "target_pct": 102.4,
         "cost": 4.7
-      },
-      {
-        "id": 115,
-        "name": "De Cuyper",
-        "team": "BHA",
-        "target_pct": 91.7,
-        "cost": 5.8
-      },
-      {
-        "id": 504,
-        "name": "Vuskovic",
-        "team": "BHA",
-        "target_pct": 89.6,
-        "cost": 5.6
       },
       {
         "id": 426,
         "name": "B.Fernandes",
         "team": "MUN",
-        "target_pct": 88.4,
+        "target_pct": 102.4,
         "cost": 11.7
       },
       {
-        "id": 385,
-        "name": "Trafford",
-        "team": "LEE",
-        "target_pct": 84.3,
-        "cost": 5.2
+        "id": 115,
+        "name": "De Cuyper",
+        "team": "BHA",
+        "target_pct": 98.4,
+        "cost": 5.8
+      },
+      {
+        "id": 15,
+        "name": "\u00d8degaard",
+        "team": "ARS",
+        "target_pct": 97.0,
+        "cost": 6.8
+      },
+      {
+        "id": 504,
+        "name": "Vuskovic",
+        "team": "BHA",
+        "target_pct": 92.6,
+        "cost": 5.6
       },
       {
         "id": 449,
         "name": "Hall",
         "team": "NEW",
-        "target_pct": 81.5,
+        "target_pct": 91.9,
+        "cost": 5.2
+      },
+      {
+        "id": 106,
+        "name": "Thiago",
+        "team": "BRE",
+        "target_pct": 89.9,
+        "cost": 7.9
+      },
+      {
+        "id": 346,
+        "name": "Calvert-Lewin",
+        "team": "LEE",
+        "target_pct": 89.2,
+        "cost": 6.5
+      },
+      {
+        "id": 385,
+        "name": "Trafford",
+        "team": "LEE",
+        "target_pct": 85.6,
         "cost": 5.2
       },
       {
         "id": 5,
         "name": "J.Timber",
         "team": "ARS",
-        "target_pct": 81.0,
+        "target_pct": 80.2,
         "cost": 6.5
-      },
-      {
-        "id": 15,
-        "name": "\u00d8degaard",
-        "team": "ARS",
-        "target_pct": 81.0,
-        "cost": 6.8
       }
     ],
     "imminent_falls": [
       {
+        "id": 512,
+        "name": "Kudus",
+        "team": "TOT",
+        "target_pct": -112.1,
+        "cost": 6.4
+      },
+      {
         "id": 258,
         "name": "Castagne",
         "team": "FUL",
-        "target_pct": -100.8,
+        "target_pct": -107.1,
         "cost": 4.5
       },
       {
         "id": 644,
         "name": "Timber",
         "team": "CRY",
-        "target_pct": -100.0,
+        "target_pct": -103.4,
         "cost": 4.9
       },
       {
         "id": 603,
         "name": "Lienou",
         "team": "LEE",
-        "target_pct": -99.3,
+        "target_pct": -101.0,
+        "cost": 4.0
+      },
+      {
+        "id": 495,
+        "name": "Austin",
+        "team": "TOT",
+        "target_pct": -100.3,
         "cost": 4.0
       },
       {
         "id": 447,
         "name": "Botman",
         "team": "NEW",
-        "target_pct": -99.1,
+        "target_pct": -100.1,
         "cost": 5.0
       },
       {
-        "id": 495,
-        "name": "Austin",
-        "team": "TOT",
-        "target_pct": -98.9,
-        "cost": 4.0
+        "id": 226,
+        "name": "Pickford",
+        "team": "EVE",
+        "target_pct": -99.4,
+        "cost": 5.5
       },
       {
         "id": 321,
         "name": "Walle Egeli",
         "team": "IPS",
-        "target_pct": -98.5,
+        "target_pct": -99.3,
         "cost": 4.3
       },
       {
         "id": 134,
         "name": "Oriola",
         "team": "BHA",
-        "target_pct": -97.7,
+        "target_pct": -98.8,
         "cost": 4.3
       },
       {
         "id": 269,
         "name": "Sessegnon",
         "team": "FUL",
-        "target_pct": -95.7,
+        "target_pct": -96.7,
         "cost": 4.3
-      },
-      {
-        "id": 512,
-        "name": "Kudus",
-        "team": "TOT",
-        "target_pct": -95.1,
-        "cost": 6.4
-      },
-      {
-        "id": 226,
-        "name": "Pickford",
-        "team": "EVE",
-        "target_pct": -93.2,
-        "cost": 5.5
       }
     ]
   },
