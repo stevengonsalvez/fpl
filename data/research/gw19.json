@@ -1,0 +1,554 @@
+{
+  "gameweek": 19,
+  "deadline_utc": "2027-01-01T18:30:00Z",
+  "captured_at_utc": "2026-12-29T20:18:13.841095+00:00",
+  "fixtures": [
+    {
+      "home": "LEE",
+      "away": "EVE",
+      "kickoff": "2027-01-01T20:00:00Z"
+    },
+    {
+      "home": "BHA",
+      "away": "MUN",
+      "kickoff": "2027-01-02T12:30:00Z"
+    },
+    {
+      "home": "ARS",
+      "away": "IPS",
+      "kickoff": "2027-01-02T15:00:00Z"
+    },
+    {
+      "home": "BRE",
+      "away": "CRY",
+      "kickoff": "2027-01-02T15:00:00Z"
+    },
+    {
+      "home": "LIV",
+      "away": "COV",
+      "kickoff": "2027-01-02T15:00:00Z"
+    },
+    {
+      "home": "NFO",
+      "away": "FUL",
+      "kickoff": "2027-01-02T15:00:00Z"
+    },
+    {
+      "home": "SUN",
+      "away": "HUL",
+      "kickoff": "2027-01-02T15:00:00Z"
+    },
+    {
+      "home": "BOU",
+      "away": "AVL",
+      "kickoff": "2027-01-02T17:30:00Z"
+    },
+    {
+      "home": "CHE",
+      "away": "NEW",
+      "kickoff": "2027-01-03T14:00:00Z"
+    },
+    {
+      "home": "MCI",
+      "away": "TOT",
+      "kickoff": "2027-01-03T16:30:00Z"
+    }
+  ],
+  "predicted_eo": [
+    {
+      "id": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "predicted_eo_pct": 160.0
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "predicted_eo_pct": 55.6
+    },
+    {
+      "id": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "predicted_eo_pct": 46.9
+    },
+    {
+      "id": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "predicted_eo_pct": 44.6
+    },
+    {
+      "id": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "predicted_eo_pct": 42.6
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "predicted_eo_pct": 37.1
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "predicted_eo_pct": 34.6
+    },
+    {
+      "id": 165,
+      "name": "Jo\u00e3o Pedro",
+      "team": "CHE",
+      "predicted_eo_pct": 31.3
+    },
+    {
+      "id": 166,
+      "name": "N.Jackson",
+      "team": "AVL",
+      "predicted_eo_pct": 31.1
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "team": "ARS",
+      "predicted_eo_pct": 30.8
+    },
+    {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "predicted_eo_pct": 30.0
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "team": "BOU",
+      "predicted_eo_pct": 26.6
+    },
+    {
+      "id": 453,
+      "name": "Barnes",
+      "team": "NEW",
+      "predicted_eo_pct": 26.5
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "predicted_eo_pct": 25.2
+    },
+    {
+      "id": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "predicted_eo_pct": 19.6
+    }
+  ],
+  "price_changes": {
+    "imminent_rises": [
+      {
+        "id": 15,
+        "name": "\u00d8degaard",
+        "team": "ARS",
+        "target_pct": 141.0,
+        "cost": 6.8
+      },
+      {
+        "id": 426,
+        "name": "B.Fernandes",
+        "team": "MUN",
+        "target_pct": 135.0,
+        "cost": 11.7
+      },
+      {
+        "id": 106,
+        "name": "Thiago",
+        "team": "BRE",
+        "target_pct": 133.8,
+        "cost": 7.9
+      },
+      {
+        "id": 346,
+        "name": "Calvert-Lewin",
+        "team": "LEE",
+        "target_pct": 131.8,
+        "cost": 6.5
+      },
+      {
+        "id": 429,
+        "name": "Rashford",
+        "team": "MUN",
+        "target_pct": 123.8,
+        "cost": 6.8
+      },
+      {
+        "id": 115,
+        "name": "De Cuyper",
+        "team": "BHA",
+        "target_pct": 115.6,
+        "cost": 5.8
+      },
+      {
+        "id": 449,
+        "name": "Hall",
+        "team": "NEW",
+        "target_pct": 114.2,
+        "cost": 5.2
+      },
+      {
+        "id": 572,
+        "name": "Tzolakis",
+        "team": "HUL",
+        "target_pct": 112.2,
+        "cost": 4.7
+      },
+      {
+        "id": 26,
+        "name": "Havertz",
+        "team": "ARS",
+        "target_pct": 109.9,
+        "cost": 7.5
+      },
+      {
+        "id": 504,
+        "name": "Vuskovic",
+        "team": "BHA",
+        "target_pct": 99.2,
+        "cost": 5.6
+      }
+    ],
+    "imminent_falls": [
+      {
+        "id": 316,
+        "name": "Emersonn",
+        "team": "IPS",
+        "target_pct": -154.3,
+        "cost": 5.3
+      },
+      {
+        "id": 366,
+        "name": "Wirtz",
+        "team": "LIV",
+        "target_pct": -151.5,
+        "cost": 8.1
+      },
+      {
+        "id": 249,
+        "name": "Barry",
+        "team": "EVE",
+        "target_pct": -128.5,
+        "cost": 5.7
+      },
+      {
+        "id": 258,
+        "name": "Castagne",
+        "team": "FUL",
+        "target_pct": -121.0,
+        "cost": 4.5
+      },
+      {
+        "id": 79,
+        "name": "Evanilson",
+        "team": "BOU",
+        "target_pct": -114.5,
+        "cost": 6.6
+      },
+      {
+        "id": 226,
+        "name": "Pickford",
+        "team": "EVE",
+        "target_pct": -110.9,
+        "cost": 5.5
+      },
+      {
+        "id": 644,
+        "name": "Timber",
+        "team": "CRY",
+        "target_pct": -110.7,
+        "cost": 4.9
+      },
+      {
+        "id": 650,
+        "name": "Affengruber",
+        "team": "FUL",
+        "target_pct": -109.5,
+        "cost": 4.3
+      },
+      {
+        "id": 268,
+        "name": "King",
+        "team": "FUL",
+        "target_pct": -107.5,
+        "cost": 5.1
+      },
+      {
+        "id": 321,
+        "name": "Walle Egeli",
+        "team": "IPS",
+        "target_pct": -104.8,
+        "cost": 4.3
+      }
+    ]
+  },
+  "squad_availability": [
+    {
+      "id": 496,
+      "name": "Kinsky",
+      "team": "TOT",
+      "position": "GK",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 31,
+      "name": "Konsa",
+      "team": "ARS",
+      "position": "DEF",
+      "is_starter": true,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "is_starter": true,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "team": "ARS",
+      "position": "DEF",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "team": "BOU",
+      "position": "MID",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 399,
+      "name": "Cherki",
+      "team": "MCI",
+      "position": "MID",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "position": "FWD",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "is_starter": true,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 138,
+      "name": "Kostoulas",
+      "team": "BHA",
+      "position": "FWD",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 302,
+      "name": "Button",
+      "team": "IPS",
+      "position": "GK",
+      "is_starter": false,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "is_starter": false,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 94,
+      "name": "Schade",
+      "team": "BRE",
+      "position": "MID",
+      "is_starter": false,
+      "status": "a",
+      "chance": 100,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 534,
+      "name": "Hume",
+      "team": "SUN",
+      "position": "DEF",
+      "is_starter": false,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    }
+  ],
+  "top_form": [
+    {
+      "id": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "form": 7.5,
+      "total_points": 126,
+      "cost": 15.9
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "form": 6.8,
+      "total_points": 92,
+      "cost": 11.7
+    },
+    {
+      "id": 453,
+      "name": "Barnes",
+      "team": "NEW",
+      "position": "MID",
+      "form": 6.7,
+      "total_points": 100,
+      "cost": 6.7
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "form": 6.3,
+      "total_points": 116,
+      "cost": 5.8
+    },
+    {
+      "id": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GK",
+      "form": 6.2,
+      "total_points": 98,
+      "cost": 5.0
+    },
+    {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "form": 6.2,
+      "total_points": 92,
+      "cost": 6.5
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "team": "BHA",
+      "position": "MID",
+      "form": 6.0,
+      "total_points": 92,
+      "cost": 5.1
+    },
+    {
+      "id": 52,
+      "name": "Alysson",
+      "team": "AVL",
+      "position": "MID",
+      "form": 5.8,
+      "total_points": 73,
+      "cost": 5.1
+    },
+    {
+      "id": 223,
+      "name": "Mateta",
+      "team": "CRY",
+      "position": "FWD",
+      "form": 5.8,
+      "total_points": 38,
+      "cost": 6.3
+    },
+    {
+      "id": 534,
+      "name": "Hume",
+      "team": "SUN",
+      "position": "DEF",
+      "form": 5.8,
+      "total_points": 67,
+      "cost": 4.2
+    }
+  ]
+}
