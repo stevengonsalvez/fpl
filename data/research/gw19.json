@@ -1,7 +1,7 @@
 {
   "gameweek": 19,
   "deadline_utc": "2027-01-01T18:30:00Z",
-  "captured_at_utc": "2026-12-31T18:04:25.415361+00:00",
+  "captured_at_utc": "2026-12-31T23:50:12.091715+00:00",
   "fixtures": [
     {
       "home": "LEE",
@@ -152,49 +152,49 @@
         "id": 366,
         "name": "Wirtz",
         "team": "LIV",
-        "target_pct": 146.8,
+        "target_pct": 174.5,
         "cost": 8.0
       },
       {
         "id": 334,
         "name": "Muharemovi\u0107",
         "team": "LEE",
-        "target_pct": 130.2,
+        "target_pct": 138.4,
         "cost": 5.5
       },
       {
         "id": 330,
         "name": "Bogle",
         "team": "LEE",
-        "target_pct": 114.9,
+        "target_pct": 118.8,
         "cost": 4.9
       },
       {
         "id": 598,
         "name": "Elvedi",
         "team": "LEE",
-        "target_pct": 103.2,
+        "target_pct": 110.1,
         "cost": 4.5
-      },
-      {
-        "id": 40,
-        "name": "Rogers",
-        "team": "CHE",
-        "target_pct": 95.4,
-        "cost": 8.1
       },
       {
         "id": 362,
         "name": "Jacquet",
         "team": "LIV",
-        "target_pct": 94.1,
+        "target_pct": 109.8,
         "cost": 5.3
+      },
+      {
+        "id": 40,
+        "name": "Rogers",
+        "team": "CHE",
+        "target_pct": 105.0,
+        "cost": 8.1
       },
       {
         "id": 167,
         "name": "Delap",
         "team": "NFO",
-        "target_pct": 82.9,
+        "target_pct": 85.9,
         "cost": 5.3
       }
     ],
@@ -203,71 +203,71 @@
         "id": 31,
         "name": "Konsa",
         "team": "ARS",
-        "target_pct": -120.6,
+        "target_pct": -127.1,
         "cost": 4.5
       },
       {
         "id": 379,
         "name": "Isak",
         "team": "LIV",
-        "target_pct": -117.5,
+        "target_pct": -120.0,
         "cost": 9.1
-      },
-      {
-        "id": 428,
-        "name": "Cunha",
-        "team": "MUN",
-        "target_pct": -109.6,
-        "cost": 7.7
       },
       {
         "id": 521,
         "name": "Kulusevski",
         "team": "TOT",
-        "target_pct": -109.5,
+        "target_pct": -114.2,
         "cost": 6.5
+      },
+      {
+        "id": 428,
+        "name": "Cunha",
+        "team": "MUN",
+        "target_pct": -113.4,
+        "cost": 7.7
       },
       {
         "id": 261,
         "name": "Iwobi",
         "team": "FUL",
-        "target_pct": -108.6,
+        "target_pct": -111.6,
         "cost": 5.4
       },
       {
         "id": 176,
         "name": "Dasilva",
         "team": "COV",
-        "target_pct": -107.3,
+        "target_pct": -109.5,
         "cost": 4.0
       },
       {
         "id": 593,
         "name": "Dedi\u0107",
         "team": "NEW",
-        "target_pct": -105.2,
+        "target_pct": -107.5,
         "cost": 4.3
       },
       {
         "id": 356,
         "name": "Virgil",
         "team": "LIV",
-        "target_pct": -104.2,
+        "target_pct": -106.2,
         "cost": 6.4
       },
       {
         "id": 269,
         "name": "Sessegnon",
         "team": "FUL",
-        "target_pct": -103.4,
+        "target_pct": -104.3,
         "cost": 4.3
       },
       {
-        "id": 633,
-        "name": "Ahanor",
-        "team": "CRY",
-        "target_pct": -102.6,
-        "cost": 4.5
+        "id": 629,
+        "name": "Zetterer",
+        "team": "LEE",
+        "target_pct": -103.2,
+        "cost": 4.0
       }
     ]
   },
