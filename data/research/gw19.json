@@ -1,7 +1,7 @@
 {
   "gameweek": 19,
   "deadline_utc": "2027-01-01T18:30:00Z",
-  "captured_at_utc": "2026-12-31T02:56:32.493566+00:00",
+  "captured_at_utc": "2026-12-31T10:29:06.713734+00:00",
   "fixtures": [
     {
       "home": "LEE",
@@ -149,97 +149,104 @@
   "price_changes": {
     "imminent_rises": [
       {
-        "id": 330,
-        "name": "Bogle",
-        "team": "LEE",
-        "target_pct": 101.0,
-        "cost": 4.9
-      },
-      {
         "id": 334,
         "name": "Muharemovi\u0107",
         "team": "LEE",
-        "target_pct": 100.2,
+        "target_pct": 114.1,
         "cost": 5.5
+      },
+      {
+        "id": 330,
+        "name": "Bogle",
+        "team": "LEE",
+        "target_pct": 107.6,
+        "cost": 4.9
+      },
+      {
+        "id": 366,
+        "name": "Wirtz",
+        "team": "LIV",
+        "target_pct": 101.2,
+        "cost": 8.0
       },
       {
         "id": 598,
         "name": "Elvedi",
         "team": "LEE",
-        "target_pct": 81.5,
+        "target_pct": 90.8,
         "cost": 4.5
       }
     ],
     "imminent_falls": [
       {
-        "id": 521,
-        "name": "Kulusevski",
-        "team": "TOT",
-        "target_pct": -101.4,
-        "cost": 6.5
+        "id": 379,
+        "name": "Isak",
+        "team": "LIV",
+        "target_pct": -109.5,
+        "cost": 9.1
       },
       {
         "id": 31,
         "name": "Konsa",
         "team": "ARS",
-        "target_pct": -101.1,
+        "target_pct": -109.4,
         "cost": 4.5
       },
       {
-        "id": 379,
-        "name": "Isak",
-        "team": "LIV",
-        "target_pct": -101.0,
-        "cost": 9.1
+        "id": 521,
+        "name": "Kulusevski",
+        "team": "TOT",
+        "target_pct": -104.9,
+        "cost": 6.5
       },
       {
         "id": 176,
         "name": "Dasilva",
         "team": "COV",
-        "target_pct": -100.4,
+        "target_pct": -103.4,
         "cost": 4.0
-      },
-      {
-        "id": 269,
-        "name": "Sessegnon",
-        "team": "FUL",
-        "target_pct": -100.3,
-        "cost": 4.3
-      },
-      {
-        "id": 629,
-        "name": "Zetterer",
-        "team": "LEE",
-        "target_pct": -99.3,
-        "cost": 4.0
-      },
-      {
-        "id": 356,
-        "name": "Virgil",
-        "team": "LIV",
-        "target_pct": -98.7,
-        "cost": 6.4
-      },
-      {
-        "id": 593,
-        "name": "Dedi\u0107",
-        "team": "NEW",
-        "target_pct": -98.2,
-        "cost": 4.3
       },
       {
         "id": 261,
         "name": "Iwobi",
         "team": "FUL",
-        "target_pct": -97.9,
+        "target_pct": -102.4,
         "cost": 5.4
       },
       {
-        "id": 653,
-        "name": "Samba",
-        "team": "MCI",
-        "target_pct": -96.4,
-        "cost": 4.4
+        "id": 428,
+        "name": "Cunha",
+        "team": "MUN",
+        "target_pct": -102.2,
+        "cost": 7.7
+      },
+      {
+        "id": 269,
+        "name": "Sessegnon",
+        "team": "FUL",
+        "target_pct": -101.7,
+        "cost": 4.3
+      },
+      {
+        "id": 593,
+        "name": "Dedi\u0107",
+        "team": "NEW",
+        "target_pct": -101.5,
+        "cost": 4.3
+      },
+      {
+        "id": 356,
+        "name": "Virgil",
+        "team": "LIV",
+        "target_pct": -101.0,
+        "cost": 6.4
+      },
+      {
+        "id": 629,
+        "name": "Zetterer",
+        "team": "LEE",
+        "target_pct": -100.4,
+        "cost": 4.0
       }
     ]
   },
@@ -256,28 +263,6 @@
       "clean": true
     },
     {
-      "id": 31,
-      "name": "Konsa",
-      "team": "ARS",
-      "position": "DEF",
-      "is_starter": true,
-      "status": "a",
-      "chance": 100,
-      "news": "",
-      "clean": true
-    },
-    {
-      "id": 8,
-      "name": "Calafiori",
-      "team": "ARS",
-      "position": "DEF",
-      "is_starter": true,
-      "status": "a",
-      "chance": 100,
-      "news": "",
-      "clean": true
-    },
-    {
       "id": 4,
       "name": "Gabriel",
       "team": "ARS",
@@ -285,6 +270,28 @@
       "is_starter": true,
       "status": "a",
       "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
+      "id": 31,
+      "name": "Konsa",
+      "team": "ARS",
+      "position": "DEF",
+      "is_starter": true,
+      "status": "a",
+      "chance": 100,
       "news": "",
       "clean": true
     },
@@ -333,6 +340,17 @@
       "clean": true
     },
     {
+      "id": 138,
+      "name": "Kostoulas",
+      "team": "BHA",
+      "position": "FWD",
+      "is_starter": true,
+      "status": "a",
+      "chance": null,
+      "news": "",
+      "clean": true
+    },
+    {
       "id": 79,
       "name": "Evanilson",
       "team": "BOU",
@@ -355,17 +373,6 @@
       "clean": true
     },
     {
-      "id": 138,
-      "name": "Kostoulas",
-      "team": "BHA",
-      "position": "FWD",
-      "is_starter": true,
-      "status": "a",
-      "chance": null,
-      "news": "",
-      "clean": true
-    },
-    {
       "id": 302,
       "name": "Button",
       "team": "IPS",
@@ -377,13 +384,13 @@
       "clean": true
     },
     {
-      "id": 115,
-      "name": "De Cuyper",
-      "team": "BHA",
+      "id": 8,
+      "name": "Calafiori",
+      "team": "ARS",
       "position": "DEF",
       "is_starter": false,
       "status": "a",
-      "chance": null,
+      "chance": 100,
       "news": "",
       "clean": true
     },
@@ -425,8 +432,8 @@
       "name": "B.Fernandes",
       "team": "MUN",
       "position": "MID",
-      "form": 8.5,
-      "total_points": 102,
+      "form": 8.2,
+      "total_points": 100,
       "cost": 11.8
     },
     {
