@@ -1,7 +1,7 @@
 {
   "gameweek": 19,
   "deadline_utc": "2027-01-01T18:30:00Z",
-  "captured_at_utc": "2027-01-01T05:57:07.175837+00:00",
+  "captured_at_utc": "2027-01-01T14:49:47.572533+00:00",
   "fixtures": [
     {
       "home": "LEE",
@@ -152,80 +152,94 @@
         "id": 167,
         "name": "Delap",
         "team": "NFO",
-        "target_pct": 87.7,
+        "target_pct": 97.4,
         "cost": 5.3
+      },
+      {
+        "id": 165,
+        "name": "Jo\u00e3o Pedro",
+        "team": "CHE",
+        "target_pct": 92.7,
+        "cost": 7.8
+      },
+      {
+        "id": 366,
+        "name": "Wirtz",
+        "team": "LIV",
+        "target_pct": 88.9,
+        "cost": 8.1
       }
     ],
     "imminent_falls": [
       {
-        "id": 653,
-        "name": "Samba",
-        "team": "MCI",
-        "target_pct": -98.7,
-        "cost": 4.4
+        "id": 236,
+        "name": "Dewsbury-Hall",
+        "team": "EVE",
+        "target_pct": -112.2,
+        "cost": 6.6
       },
       {
-        "id": 351,
-        "name": "Mamardashvili",
-        "team": "LIV",
-        "target_pct": -96.3,
-        "cost": 4.8
-      },
-      {
-        "id": 218,
-        "name": "Doucour\u00e9",
-        "team": "CRY",
-        "target_pct": -95.5,
-        "cost": 4.7
-      },
-      {
-        "id": 50,
-        "name": "Burrowes",
-        "team": "AVL",
-        "target_pct": -94.5,
-        "cost": 4.3
-      },
-      {
-        "id": 237,
-        "name": "Ndiaye",
-        "team": "MCI",
-        "target_pct": -94.2,
-        "cost": 5.6
-      },
-      {
-        "id": 148,
-        "name": "Hato",
-        "team": "CHE",
-        "target_pct": -94.0,
-        "cost": 4.4
+        "id": 79,
+        "name": "Evanilson",
+        "team": "BOU",
+        "target_pct": -110.9,
+        "cost": 6.5
       },
       {
         "id": 255,
         "name": "J.Cuenca",
         "team": "FUL",
-        "target_pct": -93.9,
+        "target_pct": -106.4,
+        "cost": 4.4
+      },
+      {
+        "id": 237,
+        "name": "Ndiaye",
+        "team": "MCI",
+        "target_pct": -104.8,
+        "cost": 5.6
+      },
+      {
+        "id": 129,
+        "name": "Ayari",
+        "team": "BHA",
+        "target_pct": -101.3,
+        "cost": 5.2
+      },
+      {
+        "id": 653,
+        "name": "Samba",
+        "team": "MCI",
+        "target_pct": -99.8,
         "cost": 4.4
       },
       {
         "id": 184,
         "name": "Grimes",
         "team": "COV",
-        "target_pct": -93.6,
+        "target_pct": -98.7,
         "cost": 4.7
-      },
-      {
-        "id": 378,
-        "name": "McConnell",
-        "team": "LIV",
-        "target_pct": -91.1,
-        "cost": 4.3
       },
       {
         "id": 201,
         "name": "Mu\u00f1oz",
         "team": "NFO",
-        "target_pct": -90.8,
+        "target_pct": -98.3,
         "cost": 5.2
+      },
+      {
+        "id": 218,
+        "name": "Doucour\u00e9",
+        "team": "CRY",
+        "target_pct": -97.8,
+        "cost": 4.7
+      },
+      {
+        "id": 50,
+        "name": "Burrowes",
+        "team": "AVL",
+        "target_pct": -97.0,
+        "cost": 4.3
       }
     ]
   },
